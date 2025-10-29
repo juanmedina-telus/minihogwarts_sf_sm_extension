@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chrome extension</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script defer src="popup.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <img src="TELUS_Digital_logo.128.png" height="48" />
+      <h1>Telus Process Helper</h1>
+      <div>
+        Process to assist
+        <select required="true" size="1" id="processSelector">
+          <option disabled>&nbsp;</option>
+          <option id="searchGoogleTxtOption" value="searchGoogleTxt">
+            Search Text On Google
+          </option>
+          <option id="fetchOrderOption" value="fetchOrder">FetchOrder</option>
+        </select>
+        <button id="runProcess">Run</button>
+      </div>
+      <br />
+      <div
+        id="processErrors"
+        style="font-size: 10px; color: red; border: solid 1px"
+      ></div>
+      <div><h6>Process Data</h6></div>
+      <div>
+        <textarea
+          id="popupTextArea"
+          name="popupTextArea"
+          rows="20"
+          cols="50"
+        ></textarea>
+      </div>
+    </div>
+  </body>
+</html>
